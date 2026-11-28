@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ToDoList</string>
+    <string name="welcome_message">Witaj w ToDoList!\nZacznij tutaj tworzyć swoją aplikację.</string>
+</resources>
